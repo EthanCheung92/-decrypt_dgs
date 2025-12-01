@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "notepad++", "notepad++\notepad++.csproj", "{4A5ADEF1-A118-419F-A3C0-33B1A431A074}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A5ADEF1-A118-419F-A3C0-33B1A431A074}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A5ADEF1-A118-419F-A3C0-33B1A431A074}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A5ADEF1-A118-419F-A3C0-33B1A431A074}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A5ADEF1-A118-419F-A3C0-33B1A431A074}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DCD67321-4535-4D9F-B808-A6CDD8EB2EE1}
+	EndGlobalSection
+EndGlobal
